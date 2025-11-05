@@ -1,0 +1,60 @@
+﻿<Window x:Class="MDK0503_test_pract_2_triangles.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Классификатор треугольников" Height="300" Width="400"
+        Background="DeepSkyBlue">
+    <Grid Margin="20">
+        <StackPanel VerticalAlignment="Center"
+                    HorizontalAlignment="Center">
+            <TextBlock Text="Введите длины сторон треугольника"
+                       FontSize="16"
+                       FontWeight="Bold"
+                       Margin="0,0,0,10"
+                       HorizontalAlignment="Center" />
+
+            <StackPanel Orientation="Horizontal"
+                        Margin="0,0,0,15">
+                <TextBox Name="SideA"
+                         Width="80"
+                         Margin="0,0,10,0"
+                         TextAlignment="Center"
+                      />
+                <TextBox Name="SideB"
+                         Width="80"
+                         Margin="0,0,10,0"
+                         TextAlignment="Center"
+                         />
+                <TextBox Name="SideC"
+                         Width="80"
+                         Margin="0,0,0,0"
+                         TextAlignment="Center"
+                         />
+            </StackPanel>
+
+            <Button Name="CheckButton"
+                    Content="Проверить"
+                    Background="Gold"
+                    Foreground="Black"
+                    FontWeight="Bold"
+                    Padding="10,5"
+                    Click="CheckButton_Click" />
+
+            <TextBlock Name="ResultText"
+                       Margin="0,20,0,0"
+                       FontSize="16"
+                       TextWrapping="Wrap"
+                       HorizontalAlignment="Center"
+                       Visibility="Collapsed" />
+
+            <Button Name="ResetButton"
+                    Content="Начать снова"
+                    Background="Gold"
+                    Foreground="Black"
+                    FontWeight="Bold"
+                    Padding="10,5"
+                    Margin="0,15,0,0"
+                    Click="ResetButton_Click"
+                    Visibility="Collapsed" />
+        </StackPanel>
+    </Grid>
+</Window>

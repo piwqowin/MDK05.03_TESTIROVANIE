@@ -1,0 +1,28 @@
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\bin\Debug\MDK0503_test_pract_2_triangles.exe.config
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\bin\Debug\MDK0503_test_pract_2_triangles.exe
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\bin\Debug\MDK0503_test_pract_2_triangles.pdb
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.csproj.AssemblyReference.cache
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MainWindow.baml
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MainWindow.g.cs
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\App.g.cs
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles_MarkupCompile.cache
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.g.resources
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.Properties.Resources.resources
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.csproj.GenerateResource.cache
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.csproj.CoreCompileInputs.cache
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.exe
+C:\Users\losti\source\repos\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.pdb
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\bin\Debug\MDK0503_test_pract_2_triangles.exe.config
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\bin\Debug\MDK0503_test_pract_2_triangles.exe
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\bin\Debug\MDK0503_test_pract_2_triangles.pdb
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.csproj.AssemblyReference.cache
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MainWindow.baml
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MainWindow.g.cs
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\App.g.cs
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles_MarkupCompile.cache
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.g.resources
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.Properties.Resources.resources
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.csproj.GenerateResource.cache
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.csproj.CoreCompileInputs.cache
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.exe
+C:\Users\piwin\Downloads\Telegram Desktop\MDK0503_test_pract_2_triangles\MDK0503_test_pract_2_triangles\obj\Debug\MDK0503_test_pract_2_triangles.pdb
